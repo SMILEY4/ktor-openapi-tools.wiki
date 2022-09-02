@@ -21,6 +21,6 @@ routing {
 ```
 
 - [Basics](Documenting-Routes-(Basics))
-- [Request Parameters](./Documenting-Routes-(Request-Parameters).md)
-- [Responses](./Documenting-Routes-(Responses).md)
-- [Request and Response Bodies](./Documenting-Routes-(Bodies).md)
+- [Request Parameters](Documenting-Routes-(Request-Parameters))
+- [Responses](Documenting-Routes-(Responses))
+- [Request and Response Bodies](Documenting-Routes-(Bodies))
