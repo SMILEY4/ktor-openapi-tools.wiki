@@ -1,0 +1,72 @@
+A working example can be found [here](https://github.com/SMILEY4/ktor-swagger-ui/blob/develop/src/test/kotlin/io/github/smiley4/ktorswaggerui/examples/AuthExample.kt).
+
+## Configuring a OpenAPI Security Scheme
+
+```kotlin
+install(SwaggerUI) {
+    securityScheme("MyBasicAuth") {
+        type = AuthType.HTTP
+        scheme = AuthScheme.BASIC
+    }
+    securityScheme("MyJwtAuth") {
+        type = AuthType.HTTP
+        scheme = AuthScheme.BEARER
+        bearerFormat = "jwt"
+    }
+    swagger {
+        defaultSecuritySchemeName = "MyBasicAuth"
+    }
+}
+```
+
+Configures two security mechanisms "MyBasicAuth" and "MyJwtAuth", that can be used across the api. By default "MyBasicAuth" will automatically be used for all protected routes - if not specified otherwise.
+
+See the official [OpenAPI Specification](https://swagger.io/specification/#security-requirement-object) for further information.
+
+
+
+## Assigning a Security Scheme to a Route
+
+Using the default security scheme:
+
+```kotlin
+routing {
+    authenticate {
+        get("hello") {
+            // handle call...
+        }
+    }
+}
+```
+
+Using another security scheme:
+
+```kotlin
+routing {
+    authenticate {
+        get("hello", {
+            securitySchemeName = "MyJwtAuth"
+        }) {
+            // handle call...
+        }
+    }
+}
+```
+
+
+
+## Default "Unauthorized"-Response
+
+A default response can be added to the OpenAPI-Spec of each protected route via the `defaultUnauthorizedResponse`-field in the plugin configuration.
+
+```kotlin
+install(SwaggerUI) {
+    swagger {
+        defaultUnauthorizedResponse = {
+            description = "Username or password is invalid."
+            // ...
+        }
+    }
+}
+```
+
