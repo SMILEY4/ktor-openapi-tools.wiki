@@ -13,3 +13,9 @@ dependencies {
     implementation 'io.github.smiley4:ktor-swagger-ui:<VERSION>'
 }
 ```
+
+Step 3. Install the "SwaggerUI"-plugin
+
+```kotlin
+install(SwaggerUI)
+```
