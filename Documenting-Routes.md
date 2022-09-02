@@ -20,7 +20,7 @@ routing {
 }
 ```
 
-- [Basics](Documenting Routes (Basics))
+- [Basics](Documenting-Routes-(Basics))
 - [Request Parameters](./Documenting-Routes-(Request-Parameters).md)
 - [Responses](./Documenting-Routes-(Responses).md)
 - [Request and Response Bodies](./Documenting-Routes-(Bodies).md)
