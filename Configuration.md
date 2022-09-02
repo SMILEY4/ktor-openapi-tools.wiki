@@ -107,6 +107,6 @@ install(SwaggerUI) {
 }
 ```
 
-- `defaultUnauthorizedResponse` - the response-information for a "401 Unauthorized"-response to automatically add to each protected route - if not specified otherwise.
+- `defaultUnauthorizedResponse` - the response-information for a "401 Unauthorized"-response to automatically add to each protected route - if not specified otherwise. See [Responses](./Documenting-Routes-(Responses).md) for more information.
 - `defaultSecuritySchemeName` - The name of the security scheme to automatically use for each protected route - if not specified otherwise.
 - `automaticTagGenerator` - Takes the url of a route as a list (split at "/") and returns an OpenAPI-Tag or null for the route (null for "no tag").
