@@ -1,5 +1,7 @@
 A working example can be found [here](https://github.com/SMILEY4/ktor-swagger-ui/blob/develop/src/test/kotlin/io/github/smiley4/ktorswaggerui/examples/AuthExample.kt).
 
+
+
 ## Configuring a OpenAPI Security Scheme
 
 ```kotlin
@@ -22,6 +24,30 @@ install(SwaggerUI) {
 Configures two security mechanisms "MyBasicAuth" and "MyJwtAuth", that can be used across the api. By default "MyBasicAuth" will automatically be used for all protected routes - if not specified otherwise.
 
 See the official [OpenAPI Specification](https://swagger.io/specification/#security-requirement-object) for further information.
+
+
+
+## Flows
+
+Example for an implicit OAuth2 flow
+
+```kotlin
+install(SwaggerUI) {
+    securityScheme("MyAuth") {
+        type = AuthType.OAUTH2
+        flows {
+            implicit {
+                authorizationUrl = "https://example.com/api/oauth/dialog"
+                scopes = mapOf(
+                    "write:pets" to "modify pets in your account",
+                    "read:pets" to "read your pets"
+                )
+            }
+        }
+    }
+    //...
+}
+```
 
 
 

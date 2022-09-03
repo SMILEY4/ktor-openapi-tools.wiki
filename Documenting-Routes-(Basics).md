@@ -21,4 +21,3 @@ get("hello", {
 - `securitySchemeName` - the name of a security mechanism specified in the plugin configuration. If not specified,  the default name also specified in the plugin configuration will be used. This field only has an effect for protected routes.
 - `request` - arbitrary grouping for all information about the incoming request. See [Request Parameters](Documenting-Routes-(Request-Parameters)) and Request and [Response Bodies](./Documenting-Routes-(Bodies).md) for more information.
 - `response` - arbitrary grouping for all information about the outgoing responses. See [Responses](Documenting-Routes-(Responses)) for more information.
-

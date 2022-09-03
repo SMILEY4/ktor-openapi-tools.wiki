@@ -8,6 +8,11 @@ get("hello", {
             body {
                 //...
             }
+            header(HttpHeaders.ContentLength, String::class) {
+                description = "The length of the returned content"
+             	required = false
+                deprecated = true
+            }
         }
         HttpStatusCode.InternalServerError to {
             description = "Something went wrong"
@@ -22,3 +27,7 @@ Maps Http-Status-Codes to Response-Specification-Objects. A status code can only
 
 - `description` - A short description of the response
 - `body` - the (optional) response body. See [Request and Response Bodies](Documenting-Routes-(Bodies)) for more information.
+- `header` - any amount of header entries.
+  - `description` - a short description of the header
+  - `required` - whether the header is required or optional
+  - `deprecated` - whether the header is deprecated and should no longer be used

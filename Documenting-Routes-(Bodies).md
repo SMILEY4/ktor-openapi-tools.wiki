@@ -27,16 +27,21 @@ get("hello", {
 body(/*schema*/) {
     description = "A brief description of the request body"
     required = true
-    example("First", /*...*/) {
+    example("First", /*value*/) {
         summary = "A short summary of the example"
         description = "A longer description of the example"
     }
-    example("Second", /*...*/)
+    example("Second", /*value*/)
+}
+
+body { // body without a schema
+    //...
 }
 ```
 
+- `schema` - (optional) the schema of the body as a "KClass" (see below for more information)
 - `required` - whether the body is required or optional
-- `example` - specifies a single example for the body. Any amount of examples can be added to a body.
+- `example` - specifies a single example for the body. Any amount of examples can be added to a body. See below for more information.
 
 
 
@@ -87,7 +92,26 @@ Just as with single objects, arrays of any type can be specified as the schema f
 
 
 
-## Example Bodies
+## Media Types
+
+A request/response body can have any amount of supported media types. If no media type is specified and a schema exists, a media type will automatically be chosen (usually "application/json" for complex models and arrays and "text/plain" for everything else)
+
+```kotlin
+body(Pet::class) {
+    mediaType(ContentType.Application.Json)
+    mediaType(ContentType.Application.Xml)
+}
+
+body {
+    mediaType(ContentType.Image.PNG)
+    mediaType(ContentType.Image.JPEG)
+    mediaType(ContentType.Image.SVG)
+}
+```
+
+
+
+## Body Examples
 
 Example objects can be provided with each body.
 
@@ -114,4 +138,13 @@ data class Pet(
 )
 ```
 
- 
+```
+example(name: String, value: Any) {
+    ...
+}
+```
+
+- `name` - each example must have a new
+- `value` - the example value as a kotlin/java object
+- `summary` - A short summary of the example
+- `description` - A longer description of the example

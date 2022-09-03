@@ -91,6 +91,33 @@ install(SwaggerUI) {
 
 
 
+## Tags
+
+Metadata for tags.
+
+```kotlin
+install(SwaggerUI) {
+    tag("MyTag1") {
+        description = "My first tag"
+        externalDocDescription = "Description of additional external documentation"
+        externalDocUrl = "https://example.com/"
+    }
+    tag("MyTag2") {
+        description = "My second tag"
+        externalDocDescription = "Description of additional external documentation"
+        externalDocUrl = "https://example.com/"
+    }
+    //...
+}
+```
+
+- `tag` - adds metadata to the tag with the given name
+- `description` - a short description of the tag
+- `externalDocDescription` - a short description of the additional external documentation 
+- `externalDocUrl` - the url to an additional external documentation
+
+
+
 ## Others
 
 Miscellaneous configuration
@@ -103,6 +130,8 @@ install(SwaggerUI) {
     }
     defaultSecuritySchemeName = "MyBasicAuth"
     automaticTagGenerator = { url -> url.firstOrNull() }
+    schemasInComponentSection = true
+    examplesInComponentSection = true
     //...
 }
 ```
@@ -110,3 +139,5 @@ install(SwaggerUI) {
 - `defaultUnauthorizedResponse` - the response-information for a "401 Unauthorized"-response to automatically add to each protected route - if not specified otherwise. See [Responses](Documenting-Routes-(Responses)) for more information.
 - `defaultSecuritySchemeName` - The name of the security scheme to automatically use for each protected route - if not specified otherwise.
 - `automaticTagGenerator` - Takes the url of a route as a list (split at "/") and returns an OpenAPI-Tag or null for the route (null for "no tag").
+- `schemasInComponentSection` - Whether to put json-schemas (of request,response bodies) into the "components"-section
+- `examplesInComponentSection` - Whether to put examples (of request,response bodies) into the "components"-section
