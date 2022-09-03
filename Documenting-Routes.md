@@ -3,11 +3,11 @@ The Swagger-UI plugin provides functions to create get, put, post, delete, ... r
 ```kotlin
 routing {
     
-	route("api") {
+    route("api") {
         
-		get {
-			// handle request...
-		}
+        get {
+            // handle request...
+        }
         
         get("hello", {
             // add api-documentation here...
@@ -15,7 +15,7 @@ routing {
             // handle request...
         }
         
-	}
+    }
     
 }
 ```
