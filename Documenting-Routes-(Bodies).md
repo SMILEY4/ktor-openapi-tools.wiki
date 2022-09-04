@@ -65,9 +65,7 @@ data class Pet(
 
 A Kotlin-class is given as the schema for the body. This can be either a primitive type as for example `Byte::class`, `Boolean::class` or `String::class` or any other more complex class, e.g. `Pet::class`.
 
-The media type for primitive types is currently always `text/plain` and `application/json` for complex types. 
-
-The json-schema for complex types is generated on the fly and provided via an automatically created route, (i.e. it is currently not part of the api-json). 
+The media-type for primitive types is `text/plain` and `application/json` for complex types (if not specified otherwise).
 
 
 
