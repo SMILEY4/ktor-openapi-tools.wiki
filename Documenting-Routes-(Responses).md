@@ -8,7 +8,7 @@ get("hello", {
             body {
                 //...
             }
-            header(HttpHeaders.ContentLength, String::class) {
+            header<String>(HttpHeaders.ContentLength) {
                 description = "The length of the returned content"
              	required = false
                 deprecated = true
@@ -16,6 +16,12 @@ get("hello", {
         }
         HttpStatusCode.InternalServerError to {
             description = "Something went wrong"
+        }
+        default {
+            description = "Default response"
+        }
+        "Custom" to {
+            description = "Response to custom status-code"
         }
     }
 }) {

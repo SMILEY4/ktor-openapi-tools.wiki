@@ -13,6 +13,7 @@ install(SwaggerUI) {
     swagger {
         forwardRoot = false
         swaggerUrl = "swagger-ui"
+        authentication = "MySwaggerAuth"
     }
     //...
 }
@@ -20,6 +21,7 @@ install(SwaggerUI) {
 
 - `forwardRoot` - whether to forward the "/"-route to the swagger-ui
 - `swaggerUrl` - the url at which the swagger-ui is available
+- `authentication` - the name of the authentication method to use for the Swagger-UI and OpenApi-Spec
 
 
 
