@@ -134,6 +134,7 @@ install(SwaggerUI) {
     automaticTagGenerator = { url -> url.firstOrNull() }
     schemasInComponentSection = true
     examplesInComponentSection = true
+    pathFilter = { method, url => url.firstOrNul() != "hidden" }
     //...
 }
 ```
@@ -143,3 +144,4 @@ install(SwaggerUI) {
 - `automaticTagGenerator` - Takes the url of a route as a list (split at "/") and returns an OpenAPI-Tag or null for the route (null for "no tag").
 - `schemasInComponentSection` - Whether to put json-schemas (of request,response bodies) into the "components"-section
 - `examplesInComponentSection` - Whether to put examples (of request,response bodies) into the "components"-section
+- `pathFilter` - Filter to apply to all routes. Return 'false' for routes to not include them in the OpenApi-Spec and Swagger-UI.
