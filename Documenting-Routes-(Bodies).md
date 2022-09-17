@@ -71,13 +71,52 @@ body(Array<Pet>::class)
 
 
 
-## External Schema
+## Custom Schemas
 
-If the json-schema of a body is stored e.g. as an external file, it can be included by specifying the url to the schema.
+### Custom Predefined Schemas
+
+Schemas can be pre-configured in the plugin-configuration and then referenced by an id.
 
 ```kotlin
-body("http://localhost:8080/schemas/myschema.json") {...}
+install(SwaggerUI) {
+	schemas {
+    	json("myCustomJsonSchema") {
+        	"""
+            {
+                "type": "object",
+                "properties": { ... }
+            }
+        	""".trimIndent()
+        }
+        openApi("myCustomSchema") {
+            Schema<Any>().apply { /*...*/ }
+        }
+        remote("myRemoteSchema", "http://localhost:8080/schemas/myschema.json")
+    }
+}
+//...
+body("myCustomJsonSchema")
+body("myCustomSchema")
+body("myRemoteSchema")
 ```
+
+- **json** - provide the schema as a json-schema
+- **openApi** - provide the schema as a "Schema"-Object
+- **remote** - the schema can be found at the given url. Only the reference is added to the OpenApi-Spec, not the complete schema.
+
+### Custom Schema-Builder
+
+A custom builder for converting a `Type` to a json-schema can also be provided.
+
+```kotlin
+install(SwaggerUI) {
+	schemas {
+        jsonSchemaBuilder { type -> myJsonSchemaBuilder(type) }
+    }
+}
+```
+
+If  `null` is returned for a type, the default built-in json-schema-builder is used for this type instead.
 
 
 

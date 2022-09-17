@@ -120,6 +120,23 @@ install(SwaggerUI) {
 
 
 
+## Schemas
+
+Provide custom schemas or a custom schema-builder.
+
+```kotlin
+install(SwaggerUI) {
+	schemas {
+		//...
+	}
+	//...
+}
+```
+
+See [Response Bodies](./Documenting-Routes-(Bodies).md) for more information.
+
+
+
 ## Others
 
 Miscellaneous configuration
