@@ -14,6 +14,11 @@ install(SwaggerUI) {
         forwardRoot = false
         swaggerUrl = "swagger-ui"
         authentication = "MySwaggerAuth"
+        onlineSpecValidator()
+        displayOperationId = true
+        showTagFilterInput = true
+        sort = SwaggerUiSort.HTTP_METHOD
+        syntaxHighlight = SwaggerUiSyntaxHighlight.MONOKAI
     }
     //...
 }
@@ -22,6 +27,11 @@ install(SwaggerUI) {
 - `forwardRoot` - whether to forward the "/"-route to the swagger-ui
 - `swaggerUrl` - the url at which the swagger-ui is available
 - `authentication` - the name of the authentication method to use for the Swagger-UI and OpenApi-Spec
+- `validatorUrl` - Swagger UI can validate specs against an online validator. This option can be used to enable/disable the validation or supply an url to a custom validator. `disableSpecValidator()` to disable validation (=default), `specValidator("myUrl")` to point to a custom validator, `onlineSpecValidator()` to use the default swagger-ui validator (https://validator.swagger.io/validator)
+- `displayOperationId` - Whether to show the operation-id of endpoints in the list
+- `showTagFilterInput` - Whether the top bar will show an edit box that you can use to filter the tagged operations.
+- `sort` - Apply a sort to the operation list of each API
+- `syntaxHighlight` - Syntax coloring theme to use
 
 
 
