@@ -32,6 +32,7 @@ body<String>() {
         description = "A longer description of the example"
     }
     example("Second", /*value*/)
+    mediaType(ContentType.Application.Json)
 }
 
 body { // body without a schema
@@ -42,10 +43,11 @@ body { // body without a schema
 - `description` - A brief description of the body
 - `required` - whether the body is required or optional
 - `example` - specifies a single example for the body. Any amount of examples can be added to a body. See below for more information.
+- `mediaType` - the media-type of the object (application/json or text/plain by default)
 
 
 
-## Schema of the Body 
+## Schema of the Body
 
 Any primitive or more complex Kotlin-class can be used as the schema of a body. If no media-type is specified, a matching one will be picket automatically. The media type for primitive types is currently always `text/plain` and `application/json` for complex types. 
 
@@ -68,6 +70,45 @@ body(Int::class)
 body(Pet::class)
 body(Array<Pet>::class)
 ```
+
+
+
+## Multipart-Bodies
+
+The definition for multipart-bodies is similar to that of normal bodies.
+
+```kotlin
+multipartBody {
+    description = "A brief description of the request body"
+    required = true
+    mediaType(ContentType.MultiPart.FormData)
+    part<File>("myImage") {
+        mediaTypes = setOf(
+            ContentType.Image.PNG,
+            ContentType.Image.JPEG,
+            ContentType.Image.GIF
+        )
+    }
+    part<Metadata>("myMetadata")
+}
+//...
+data class Metadata(
+    val format: String,
+    val location: Coords
+)
+data class Coords(
+    val lat: Float,
+    val long: Float
+)
+```
+
+- `description` - A brief description of the body
+- `required` - whether the body is required or optional
+- `mediaType` - the media-type of the object (multipart/formdata by default)
+- `part` - one part of the body with the given name and type/schema (use `java.io.File` for file-uploads/downloads)
+  - `mediaTypes` - specify custom valid content-types for the part
+  - `headers` - include custom headers for the part
+
 
 
 
@@ -98,6 +139,9 @@ install(SwaggerUI) {
 body("myCustomJsonSchema")
 body("myCustomSchema")
 body("myRemoteSchema")
+multipartBody {
+    part("myPart", "myCustomSchema")
+}
 ```
 
 - **json** - provide the schema as a json-schema
