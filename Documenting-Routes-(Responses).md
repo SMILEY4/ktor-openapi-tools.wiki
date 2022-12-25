@@ -10,7 +10,7 @@ get("hello", {
             }
             header<String>(HttpHeaders.ContentLength) {
                 description = "The length of the returned content"
-             	required = false
+                required = false
                 deprecated = true
             }
         }
