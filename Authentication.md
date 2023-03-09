@@ -23,6 +23,8 @@ install(SwaggerUI) {
 
 Configures two security mechanisms "MyBasicAuth" and "MyJwtAuth", that can be used across the api. By default "MyBasicAuth" will automatically be used for all protected routes - if not specified otherwise.
 
+Multiple default security mechanisms can be specified with `defaultSecuritySchemeNames = setOf(...)` 
+
 See the official [OpenAPI Specification](https://swagger.io/specification/#security-requirement-object) for further information.
 
 
@@ -72,6 +74,20 @@ routing {
     authenticate {
         get("hello", {
             securitySchemeName = "MyJwtAuth"
+        }) {
+            // handle call...
+        }
+    }
+}
+```
+
+Using multiple security schemes (any given one can be used)
+
+```kotlin
+routing {
+    authenticate {
+        get("hello", {
+            securitySchemeNames = setOf("MyJwtAuth", "MyBasicAuth")
         }) {
             // handle call...
         }

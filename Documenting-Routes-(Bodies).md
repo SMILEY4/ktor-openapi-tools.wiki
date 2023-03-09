@@ -118,6 +118,8 @@ data class Coords(
 
 Schemas can be pre-configured in the plugin-configuration and then referenced by an id.
 
+#### Configuration
+
 ```kotlin
 install(SwaggerUI) {
 	schemas {
@@ -136,17 +138,34 @@ install(SwaggerUI) {
     }
 }
 //...
-body("myCustomJsonSchema")
-body("myCustomSchema")
-body("myRemoteSchema")
+body(obj("myCustomJsonSchema"))
+body(obj("myCustomSchema"))
+body(obj("myRemoteSchema"))
 multipartBody {
-    part("myPart", "myCustomSchema")
+    part("myPart", obj("myCustomSchema"))
 }
 ```
 
 - **json** - provide the schema as a json-schema
 - **openApi** - provide the schema as a "Schema"-Object
 - **remote** - the schema can be found at the given url. Only the reference is added to the OpenApi-Spec, not the complete schema.
+
+#### Usage
+
+Custom schemas can be referenced by their id as the body of an request or response.
+
+```kotlin
+body("myCustomJsonSchema") // "myCustomJsonSchema" is the schema of the body
+body(obj("myRemoteSchema")) // same as "body("myRemoteSchema")"
+
+body(array("myCustomSchema")) // body is an array with elements of in the schema "myCustomSchema"
+
+multipartBody {
+    part("myPart", obj("myCustomSchema")) // same as part("myPart", "myCustomSchema")
+}
+```
+
+
 
 ### Custom Schema-Builder
 

@@ -158,21 +158,25 @@ install(SwaggerUI) {
         // ...
     }
     defaultSecuritySchemeName = "MyBasicAuth"
+    defaultSecuritySchemeNames = setOf("MyBasicAuth", "MyTokenAuth")
     automaticTagGenerator = { url -> url.firstOrNull() }
     schemasInComponentSection = true
     examplesInComponentSection = true
     pathFilter = { method, url => url.firstOrNul() != "hidden" }
     schemaGeneratorConfigBuilder.with(Option.GETTER_METHODS)
     canonicalNameObjectRefs = false
+    ignoredRouteSelectors = listOf(MyIgnoredRouteSelector::class)
     //...
 }
 ```
 
 - `defaultUnauthorizedResponse` - the response-information for a "401 Unauthorized"-response to automatically add to each protected route - if not specified otherwise. See [Responses](Documenting-Routes-(Responses)) for more information.
 - `defaultSecuritySchemeName` - The name of the security scheme to automatically use for each protected route - if not specified otherwise.
+- `defaultSecuritySchemeNames` - The name of the security schemes to automatically use for each protected route - if not specified otherwise.
 - `automaticTagGenerator` - Takes the url of a route as a list (split at "/") and returns an OpenAPI-Tag or null for the route (null for "no tag").
 - `schemasInComponentSection` - Whether to put json-schemas (of request,response bodies) into the "components"-section
 - `examplesInComponentSection` - Whether to put examples (of request,response bodies) into the "components"-section
 - `pathFilter` - Filter to apply to all routes. Return 'false' for routes to not include them in the OpenApi-Spec and Swagger-UI.
 - `schemaGeneratorConfigBuilder` - can be used to customize or replace the  configuration-builder for the json-schema-generator (see https://victools.github.io/jsonschema-generator/#generator-options for more information)
 - `canonicalNameObjectRefs` - false (default) to use the shorter simple-name of a class for an object reference or true to use the full canonical name (class + package-name)
+- `ignoredRouteSelectors ` - ktor route-selectors (and all their sub-classes) in this list are ignored in the route-urls
