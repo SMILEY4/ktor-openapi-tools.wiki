@@ -73,6 +73,29 @@ body(Array<Pet>::class)
 
 
 
+## Swagger @Schema-Annotation
+
+Classes and fields can be annotated with the `@Schema`-annotation to add information such as an description, a title for the schema or whether a field is nullable.
+
+Example:
+
+```kotlin
+@Schema(title = "The Schema for a person")
+data class Person(
+    
+    @field:Schema(description = "the name of the person")
+    val name: String,
+    
+    @field:Schema(description = "the age of the person in years", nullable = true)
+    val age: Int
+    
+)
+```
+
+For more information, see https://github.com/victools/jsonschema-generator/tree/main/jsonschema-module-swagger-2 or https://github.com/swagger-api/swagger-core/wiki/Swagger-2.X---Annotations#schema
+
+
+
 ## Multipart-Bodies
 
 The definition for multipart-bodies is similar to that of normal bodies.
