@@ -87,7 +87,7 @@ data class Person(
     val name: String,
     
     @field:Schema(description = "the age of the person in years", nullable = true)
-    val age: Int
+    val age: Int?
     
 )
 ```
