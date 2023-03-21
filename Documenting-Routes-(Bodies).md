@@ -75,7 +75,7 @@ body(Array<Pet>::class)
 
 ## Swagger @Schema-Annotation
 
-Classes and fields can be annotated with the `@Schema`-annotation to add information such as an description, a title for the schema or whether a field is nullable.
+Classes and fields can be annotated with the `@Schema`-annotation to add information such as an description, a title for the schema or whether a field is nullable or required.
 
 Example:
 
@@ -83,7 +83,7 @@ Example:
 @Schema(title = "The Schema for a person")
 data class Person(
     
-    @field:Schema(description = "the name of the person")
+    @field:Schema(description = "the name of the person", required = true)
     val name: String,
     
     @field:Schema(description = "the age of the person in years", nullable = true)
