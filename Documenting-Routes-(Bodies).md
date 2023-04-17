@@ -75,7 +75,9 @@ body(Array<Pet>::class)
 
 ## Swagger @Schema-Annotation
 
-Classes and fields can be annotated with the `@Schema`-annotation to add information such as an description, a title for the schema or whether a field is nullable or required.
+Classes and fields can be annotated with the `@Schema` and `@ArraySchema` annotations to add information such as an description, example-values, a title for the schema or whether a field is nullable.
+
+The tested and fully supported features of the `@Schema`-annotation are: `title`, `description`, `nullable`, `format`, `example`, `minLength`, `maxLength`, `minimum`, `maximum`, `minItems`, `maxItems`, `uniqueItems`.
 
 Example:
 
@@ -252,7 +254,7 @@ data class Pet(
 )
 ```
 
-```
+```kotlin
 example(name: String, value: Any) {
     ...
 }
@@ -262,3 +264,47 @@ example(name: String, value: Any) {
 - `value` - the example value as a kotlin/java object
 - `summary` - A short summary of the example
 - `description` - A longer description of the example
+
+Examples can also be auto-generated via the help of the annotations `@Example` or  `@Schema`. Both can be added to fields of the models and no additional example has to be specified. Examples specifically provided with each route have higher priority than examples generated from annotations. 
+
+Example using the `@Example`-Annotations:
+
+```kotlin
+import io.github.smiley4.ktorswaggerui.dsl.Example
+
+data class Person(
+
+    @Example("Steve")
+    val name: String,
+
+    @Example("42")
+    val age: Int,
+
+    @Example("172")
+    val size: Float,
+
+    @Example("false")
+    val robot: Boolean,
+)
+```
+
+Example using the `@Schema`-Annotation:
+
+```kotlin
+import io.swagger.v3.oas.annotations.media.Schema
+
+data class Person(
+
+    @field:Schema(example = "Steve")
+    val name: String,
+
+    @field:Schema(example = "42")
+    val age: Int,
+
+    @field:Schema(example = "172")
+    val size: Float,
+
+    @field:Schema(example = "false")
+    val robot: Boolean
+)
+```
