@@ -1,10 +1,23 @@
-## Content
-
 - [Installation](Installation)
-- [Plugin Configuration](Configuration)
+- [Plugin Configuration](Plugin-Configuration)
 - [Documenting Routes](Documenting-Routes)
-   - [Basics](Documenting-Routes-(Basics))
-   - [Request Parameters](Documenting-Routes-(Request-Parameters))
-   - [Responses](Documenting-Routes-(Responses))
-   - [Request and Response Bodies](Documenting-Routes-(Bodies))
+	- [Basics](Basics-(Documenting-Routes))
+	- [Request](Request)
+		- [Parameters](Request-Parameters)
+	- [Responses](Responses)
+	- [Request and Response Bodies](Request-and-Response-Bodies)
+	  - [Basics](Request-and-Response-Bodies-Basics)
+	  - [Custom Schemas](Request-and-Response-Bodies-Custom-Schemas)
+	  - [Examples](Request-and-Response-Bodies-Examples)
+- [Authentication](Authentication)
+- [Customizing Schema and Example Encoding](Cusomizing-Schema-and-Example-Encoding)
+  - [Json-Schema-Generation](Json-Schema-Generation)
+  - [Example Serialization](Example-Serialization)
+  - [Kotlinx and Multiplatform Encoder Example](Kotlinx-Multiplatform-Encoder-Example.md)
+
+- [Changelog](Changelog)
+
+
+
+For the documentation of versions 1.x click [here](V1-Home).
 
