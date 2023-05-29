@@ -28,5 +28,5 @@ get("hello", {
 - `hidden` - whether to include this route in the openapi-spec (default is false)
 - `securitySchemeName` - the name of a security mechanism specified in the plugin configuration. If not specified (and none specified with `securitySchemeNames`),  the default name also specified in the plugin configuration will be used. This field only has an effect for protected routes.
 - `securitySchemeNames` - the names of the possible security mechanisms specified in the plugin configuration. If not specified (and none specified with `securitySchemeName`),  the default name also specified in the plugin configuration will be used. This field only has an effect for protected routes.
-- `request` - arbitrary grouping for all information about the incoming request. See [Request Parameters](Documenting-Routes-(Request-Parameters)) and Request and [Response Bodies](./Documenting-Routes-(Bodies).md) for more information.
-- `response` - arbitrary grouping for all information about the outgoing responses. See [Responses](Documenting-Routes-(Responses)) for more information.
+- `request` - arbitrary grouping for all information about the incoming request. See [Request Parameters](V1-Documenting-Routes-(Request-Parameters)) and Request and [Response Bodies](V1-Documenting-Routes-(Bodies).md) for more information.
+- `response` - arbitrary grouping for all information about the outgoing responses. See [Responses](V1-Documenting-Routes-(Responses)) for more information.

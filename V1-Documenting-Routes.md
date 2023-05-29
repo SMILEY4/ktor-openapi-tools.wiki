@@ -24,7 +24,7 @@ routing {
 }
 ```
 
-- [Basics](Documenting-Routes-(Basics))
-- [Request Parameters](Documenting-Routes-(Request-Parameters))
-- [Responses](Documenting-Routes-(Responses))
-- [Request and Response Bodies](Documenting-Routes-(Bodies))
+- [Basics](V1-Documenting-Routes-(Basics))
+- [Request Parameters](V1-Documenting-Routes-(Request-Parameters))
+- [Responses](V1-Documenting-Routes-(Responses))
+- [Request and Response Bodies](V1-Documenting-Routes-(Bodies))

@@ -62,7 +62,7 @@ install(SwaggerUI) {
 
 
 
-## Server
+## Servers
 
 Connectivity information to any amount of target servers. See the official [OpenAPI Specification](https://swagger.io/specification/#server-object) for further information.
 
@@ -82,7 +82,7 @@ install(SwaggerUI) {
 
 
 
-## Security Scheme
+## Security Schemes
 
 The security mechanisms that can be used across the API. See the official [OpenAPI Specification](https://swagger.io/specification/#security-requirement-object) for further information.
 
@@ -105,7 +105,7 @@ install(SwaggerUI) {
 
 ## Tags
 
-Metadata for tags.
+Add additional information for tags.
 
 ```kotlin
 install(SwaggerUI) {
@@ -123,27 +123,66 @@ install(SwaggerUI) {
 }
 ```
 
-- `tag` - adds metadata to the tag with the given name
+- `tag("name")` - the name of the tag to add the information to 
 - `description` - a short description of the tag
 - `externalDocDescription` - a short description of the additional external documentation 
 - `externalDocUrl` - the url to an additional external documentation
 
 
 
-## Schemas
+## Custom Schemas
 
-Provide custom schemas or a custom schema-builder.
+Provide custom or remote schemas.
 
 ```kotlin
 install(SwaggerUI) {
-	schemas {
-		//...
+	customSchemas {
+		json("customSchema1") {
+            """{"type": "string"}"""
+        }
+        openApi("customSchema2") {
+            Schema<Any>.apply {
+                type = "string"
+            }
+        }
+        remote("customSchema3", "example.com/schema")
 	}
 	//...
 }
 ```
 
+- `json("schemaId")` - provide a schema as a json-string
+-  `openApi("schemaId")` - provide a schema as an openapi Schema-instance
+- `remote` - provide a remote schema at the given url
+
 See [Response Bodies](./Documenting-Routes-(Bodies).md) for more information.
+
+
+
+## Encoding
+
+```kotlin
+install(SwaggerUI) {
+    encoding {
+        schemaEncoder { type ->
+            SchemaGenerator(EncodingConfig.schemaGeneratorConfigBuilder().build())
+                .generateSchema(type.javaType)
+                .toPrettyString()
+        }
+        schemaDefinitionsField = "\$defs"
+        exampleEncoder { type, example ->
+            jacksonObjectMapper().writeValueAsString(example)
+        }
+    }
+	//...
+}
+```
+
+Customize or replace the default schema and example encoders
+
+- `schemaEncoder` - encode the given type as a json-schema-string
+- `schemaDefinitionsField` - the name of the field in the json-schema containing additional schema definitions
+- `exampleEncoder` - encode the given example value (of the given type) as a json-string
 
 
 
@@ -159,12 +198,8 @@ install(SwaggerUI) {
     }
     defaultSecuritySchemeName = "MyBasicAuth"
     defaultSecuritySchemeNames = setOf("MyBasicAuth", "MyTokenAuth")
-    automaticTagGenerator = { url -> url.firstOrNull() }
-    schemasInComponentSection = true
-    examplesInComponentSection = true
+    generateTags { url -> listOf(url.firstOrNull()) }
     pathFilter = { method, url => url.firstOrNul() != "hidden" }
-    schemaGeneratorConfigBuilder.with(Option.GETTER_METHODS)
-    canonicalNameObjectRefs = false
     ignoredRouteSelectors = listOf(MyIgnoredRouteSelector::class)
     //...
 }
@@ -173,10 +208,6 @@ install(SwaggerUI) {
 - `defaultUnauthorizedResponse` - the response-information for a "401 Unauthorized"-response to automatically add to each protected route - if not specified otherwise. See [Responses](Documenting-Routes-(Responses)) for more information.
 - `defaultSecuritySchemeName` - The name of the security scheme to automatically use for each protected route - if not specified otherwise.
 - `defaultSecuritySchemeNames` - The name of the security schemes to automatically use for each protected route - if not specified otherwise.
-- `automaticTagGenerator` - Takes the url of a route as a list (split at "/") and returns an OpenAPI-Tag or null for the route (null for "no tag").
-- `schemasInComponentSection` - Whether to put json-schemas (of request,response bodies) into the "components"-section
-- `examplesInComponentSection` - Whether to put examples (of request,response bodies) into the "components"-section
+- `generateTags` - Takes the url of a route as a list (split at every "/") and returns tags for the route (null-elements are ignored).
 - `pathFilter` - Filter to apply to all routes. Return 'false' for routes to not include them in the OpenApi-Spec and Swagger-UI.
-- `schemaGeneratorConfigBuilder` - can be used to customize or replace the  configuration-builder for the json-schema-generator (see https://victools.github.io/jsonschema-generator/#generator-options for more information)
-- `canonicalNameObjectRefs` - false (default) to use the shorter simple-name of a class for an object reference or true to use the full canonical name (class + package-name)
 - `ignoredRouteSelectors ` - ktor route-selectors (and all their sub-classes) in this list are ignored in the route-urls
