@@ -11,6 +11,7 @@ get("hello", {
     deprecated = false
     securitySchemeName = "MyBasicAuth"
     securitySchemeName = setOf("MyBasicAuth", "MyTokenAuth")
+    protected = true
     request {
         //...
     }
@@ -28,5 +29,8 @@ get("hello", {
 - `hidden` - whether to include this route in the openapi-spec
 - `securitySchemeName` - the name of a security mechanism specified in the plugin configuration. If not specified (and none specified with `securitySchemeNames`), the default name also specified in the plugin configuration will be  used. This field only has an effect for protected routes.
 - `securitySchemeNames` - the names of the possible security mechanisms specified in the plugin configuration. If not specified (and none specified with `securitySchemeName`), the default name also specified in the plugin configuration will be used. This field only has an effect for protected routes.
+- `protected` - Specifies whether this operation is protected. If not specified (i.e. "null"), the authentication state of the Ktor route will be used (i.e. whether it is surrounded by an authenticate-block or not).
 - `request` - grouping for all information about the incoming request. See [Request](Request) for more information.
 - `response` - grouping for all information about the outgoing responses. See [Responses](Responses) for more information.
+
+[io.ktor.server.auth.authenticate]:
