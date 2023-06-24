@@ -1,20 +1,30 @@
-Step 1. Add the JitPack repository
+Starting with version 2.2.0, dependencies are published on maven central. Older versions (<2.2.0) are available on jitpack.io
 
-```kotlin
-repositories {
-    maven { url "https://jitpack.io" }
-}
-```
-
-Step 2. Add the dependency
+**Versions >= 2.2.0**
 
 ```kotlin
 dependencies {
-    implementation 'io.github.smiley4:ktor-swagger-ui:<VERSION>'
+    implementation "io.github.smiley4:ktor-swagger-ui:<VERSION>"
 }
 ```
 
-Step 3. Install the "SwaggerUI"-plugin
+**Versions < 2.2.0**
+
+1. Add the JitPack repository
+```kotlin
+repositories {
+    maven { url = uri("https://jitpack.io") }
+}
+```
+
+2. Add the dependency
+```kotlin
+dependencies {
+    implementation "io.github.smiley4:ktor-swagger-ui:<VERSION>"
+}
+```
+
+**Install the "SwaggerUI"-plugin**
 
 ```kotlin
 install(SwaggerUI)
