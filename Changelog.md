@@ -1,3 +1,11 @@
+## 2.2.0
+
+- publish to maven central
+
+## 2.1.0
+
+- add flag `protected` to route-documentation to overwrite default behaviour, i.e. manually mark route as protected or not
+
 ## 2.0.0
 
 - improved automatic schema handling
