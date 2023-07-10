@@ -2,5 +2,5 @@ The default encoders for schema-generation and json-serialization can be complet
 
 - [Json-Schema-Generation](Json-Schema-Generation)
 - [Example Serialization](Example-Serialization)
-- [Kotlinx and Multiplatform Encoder Example](Kotlinx-Multiplatform-Encoder-Example.md)
+- [Kotlinx and Multiplatform Encoder Example](Kotlinx-Multiplatform-Encoder-Example)
 
