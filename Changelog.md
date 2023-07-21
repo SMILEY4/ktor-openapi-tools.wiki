@@ -1,3 +1,7 @@
+## 2.2.1
+
+- fixed a bug where the component name of schemas of inner array elements was wrong
+
 ## 2.2.0
 
 - publish to maven central
