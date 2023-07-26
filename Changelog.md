@@ -1,3 +1,7 @@
+## 2.2.2
+
+- fix bug: Schema-annotation with "nullable = true" breaks schema generation
+
 ## 2.2.1
 
 - fixed a bug where the component name of schemas of inner array elements was wrong
