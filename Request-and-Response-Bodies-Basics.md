@@ -40,6 +40,7 @@ body(Int::class)
 body(Pet::class)
 ```
 
+For file-uploads or downloads `java.io.File` can be used as the type of the body.
 
 
 ## Swagger @Schema-Annotation
