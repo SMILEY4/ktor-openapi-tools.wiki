@@ -1,3 +1,7 @@
+## 2.2.3
+
+- fix bug: schema for file-uploads not generated correctly
+
 ## 2.2.2
 
 - fix bug: Schema-annotation with "nullable = true" breaks schema generation
