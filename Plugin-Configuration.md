@@ -13,6 +13,7 @@ install(SwaggerUI) {
     swagger {
         forwardRoot = false
         swaggerUrl = "swagger-ui"
+        rootHostPath = "/my-ktor-web-app"
         authentication = "MySwaggerAuth"
         onlineSpecValidator()
         displayOperationId = true
@@ -26,6 +27,7 @@ install(SwaggerUI) {
 
 - `forwardRoot` - whether to forward the "/"-route to the swagger-ui
 - `swaggerUrl` - the url at which the swagger-ui is available
+- `rootHostPath` - the path under which the ktor-app is deployed. Can be useful if a reverse proxy is in use.
 - `authentication` - the name of the authentication method to use for the Swagger-UI and OpenApi-Spec
 - `validatorUrl` - Swagger UI can validate specs against an online validator. This option can be used to enable/disable the validation or supply an url to a custom validator. `disableSpecValidator()` to disable validation (=default), `specValidator("myUrl")` to point to a custom validator, `onlineSpecValidator()` to use the default swagger-ui validator (https://validator.swagger.io/validator)
 - `displayOperationId` - Whether to show the operation-id of endpoints in the list
@@ -148,12 +150,14 @@ install(SwaggerUI) {
         remote("customSchema3", "example.com/schema")
 	}
 	//...
+	includeAll = false
 }
 ```
 
 - `json("schemaId")` - provide a schema as a json-string
--  `openApi("schemaId")` - provide a schema as an openapi Schema-instance
+- `openApi("schemaId")` - provide a schema as an openapi Schema-instance
 - `remote` - provide a remote schema at the given url
+- `includeAll` - whether to include all custom schemas or only those directly references by any route
 
 See [Response Bodies](./Documenting-Routes-(Bodies).md) for more information.
 
