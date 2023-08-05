@@ -1,5 +1,6 @@
 Schemas can be pre-configured in the plugin-configuration and then referenced later by bodies as their type.
 
+By default, custom schemas are only included in the generated spec when they are directly references by at least one documentation of a route. The behavor can be changed with the `customSchemas.includeAll`-field in the plugin-config.
 
 
 ## Defining Custom Schemas
