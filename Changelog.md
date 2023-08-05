@@ -1,3 +1,9 @@
+## 2.3.0
+
+- add `rootHostPath` to plugin-config for improved support for reverse-proxies
+- add `customSchemas.includeAll` to plugin-config to also include custom schemas that are not directly references by any route
+- add github actions to automatically run tests and-code style-checks
+
 ## 2.2.3
 
 - fix bug: schema for file-uploads not generated correctly
