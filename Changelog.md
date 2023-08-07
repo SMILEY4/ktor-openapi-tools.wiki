@@ -1,3 +1,7 @@
+## 2.3.1
+
+- fix bug: schemas with wildcard generics (e.g. Array<*>) throw exception
+
 ## 2.3.0
 
 - add `rootHostPath` to plugin-config for improved support for reverse-proxies
