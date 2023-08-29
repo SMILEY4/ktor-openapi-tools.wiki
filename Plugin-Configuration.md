@@ -132,6 +132,25 @@ install(SwaggerUI) {
 
 
 
+## External Documentation
+
+Add a reference to external documentation.
+
+```kotlin
+install(SwaggerUI) {
+    externalDocs {
+        url = "https://github.com/SMILEY4/ktor-swagger-ui/wiki"
+        description = "Sample external documentation object"
+    }
+    //...
+}
+```
+
+- `url` - the url to an additional external documentation
+- `description` - a short description of the additional external documentation 
+
+
+
 ## Custom Schemas
 
 Provide custom or remote schemas.

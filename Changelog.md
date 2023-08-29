@@ -1,3 +1,7 @@
+## 2.4.0
+
+- add support for external documentation
+
 ## 2.3.1
 
 - fix bug: schemas with wildcard generics (e.g. Array<*>) throw exception
