@@ -9,6 +9,7 @@
 	  - [Basics](Request-and-Response-Bodies-Basics)
 	  - [Custom Schemas](Request-and-Response-Bodies-Custom-Schemas)
 	  - [Examples](Request-and-Response-Bodies-Examples)
+	- [Type-safe Routes (Resources-Plugin)](Resources-Plugin)
 - [Authentication](Authentication)
 - [Customizing Schema and Example Encoding](Cusomizing-Schema-and-Example-Encoding)
   - [Json-Schema-Generation](Json-Schema-Generation)

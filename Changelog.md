@@ -1,3 +1,7 @@
+## 2.5.0
+
+- add support for type-safe routes / resources-plugin
+
 ## 2.4.0
 
 - add support for external documentation
