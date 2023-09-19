@@ -32,5 +32,3 @@ get("hello", {
 - `protected` - Specifies whether this operation is protected. If not specified (i.e. "null"), the authentication state of the Ktor route will be used (i.e. whether it is surrounded by an authenticate-block or not).
 - `request` - grouping for all information about the incoming request. See [Request](Request) for more information.
 - `response` - grouping for all information about the outgoing responses. See [Responses](Responses) for more information.
-
-[io.ktor.server.auth.authenticate]:
