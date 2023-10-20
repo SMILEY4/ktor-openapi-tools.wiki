@@ -49,9 +49,9 @@ request {
 By default, the schema is used as an object as is, but can also be references as the element-type of an array 
 
 ```kotlin
-body("myCustomJsonSchema") // "myCustomJsonSchema" is the schema of the body
-body(obj("myRemoteSchema")) // same as "body("myRemoteSchema")"
+body(custom"myCustomJsonSchema")) // "myCustomJsonSchema" is the schema of the body
+body("myRemoteSchema") // same as "custom("myRemoteSchema")"
 
-body(array("myCustomSchema")) // body is an array with elements of in the schema "myCustomSchema"
+body(multipleOf(custom("myCustomSchema"))) // body is an array with elements of in the schema "myCustomSchema"
 ```
 

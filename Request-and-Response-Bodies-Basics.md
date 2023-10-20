@@ -125,6 +125,42 @@ data class Coords(
 
 
 
+## OneOf, MultipleOf, TypeOf
+
+The basic schema of a body can easily be enhanced with `oneOf`, `multipleOf` (and `typeOf`).
+
+```kotlin
+request {
+    // describe a body allowing a mixed list of rectangles, circles and points
+    body(
+        multipleOf(
+            oneOf(
+                typeOf(Rectangle::class),
+                typeOf(Circle::class),
+                typeOf(Point::class),
+            )
+        )
+    )
+}
+```
+
+  This will result in the following schema:
+
+```json
+{
+  "type" : "array",
+  "items" : {
+    "oneOf" : [
+      { "$ref" : "#/components/schemas/Rectangle" },
+      { "$ref" : "#/components/schemas/Circle" },
+      { "$ref" : "#/components/schemas/Point" }
+    ]
+  }
+}
+```
+
+
+
 ## Customizing Schema-Generation
 
 See [here](Cusomizing-Schema-and-Example-Encoding) for more information.

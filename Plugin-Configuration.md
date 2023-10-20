@@ -224,6 +224,9 @@ install(SwaggerUI) {
     generateTags { url -> listOf(url.firstOrNull()) }
     pathFilter = { method, url => url.firstOrNul() != "hidden" }
     ignoredRouteSelectors = listOf(MyIgnoredRouteSelector::class)
+    spec("specName") {
+        //...
+    }
     //...
 }
 ```
@@ -234,3 +237,4 @@ install(SwaggerUI) {
 - `generateTags` - Takes the url of a route as a list (split at every "/") and returns tags for the route (null-elements are ignored).
 - `pathFilter` - Filter to apply to all routes. Return 'false' for routes to not include them in the OpenApi-Spec and Swagger-UI.
 - `ignoredRouteSelectors ` - ktor route-selectors (and all their sub-classes) in this list are ignored in the route-urls
+- `spec(specName)` - used to customized individual openapi-specs and swagger-uis is multiple are present. The fill plugin-config can be accessed inside the block. The "top-level"-plugin-config serves as a base while inddividual fields can be overwritten inside this block.

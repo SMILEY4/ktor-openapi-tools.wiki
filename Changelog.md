@@ -1,3 +1,8 @@
+## 2.6.0
+
+- allow for multiple openapi-specs and swagger-uis
+- simpler request and response-body schema customization (oneOf, multipleOf, custom)
+
 ## 2.5.0
 
 - add support for type-safe routes / resources-plugin

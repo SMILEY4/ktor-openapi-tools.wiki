@@ -14,8 +14,8 @@
 - [Customizing Schema and Example Encoding](Cusomizing-Schema-and-Example-Encoding)
   - [Json-Schema-Generation](Json-Schema-Generation)
   - [Example Serialization](Example-Serialization)
-  - [Kotlinx and Multiplatform Encoder Example](Kotlinx-Multiplatform-Encoder-Example.md)
-
+  - [Kotlinx and Multiplatform Encoder Example](Kotlinx-Multiplatform-Encoder-Example)
+- [Multiple Swagger-UIs](Multiple-Swagger-UIs)
 - [Changelog](Changelog)
 
 
