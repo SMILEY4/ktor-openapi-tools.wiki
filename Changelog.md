@@ -1,3 +1,8 @@
+## 2.7.0
+
+- upgraded dependency versions
+- fixed: missing properties that start with 'is[A-Z]' https://github.com/SMILEY4/ktor-swagger-ui/issues/60
+
 ## 2.6.0
 
 - allow for multiple openapi-specs and swagger-uis
