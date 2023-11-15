@@ -1,3 +1,7 @@
+## 2.7.1
+
+- fix: displayed routes using the resources-plugin contained parameters in the url
+
 ## 2.7.0
 
 - upgraded dependency versions
