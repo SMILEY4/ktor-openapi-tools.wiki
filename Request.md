@@ -2,7 +2,7 @@ Information about a request is added in the `request`-block of a route-documenta
 
 ```kotlin
 get("example", {
-	// ...
+    // ...
     request {
 	pathParameter<String>("pathParam")
         queryParameter<String>("queryParam")
