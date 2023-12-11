@@ -86,7 +86,7 @@ install(SwaggerUI) {
 
 ## Security Schemes
 
-The security mechanisms that can be used across the API. See the official [OpenAPI Specification](https://swagger.io/specification/#security-requirement-object) for further information.
+The security mechanisms that can be used across the API. See the official [OpenAPI Specification](https://swagger.io/specification/#security-scheme-object) for further information.
 
 ```kotlin
 install(SwaggerUI) {
