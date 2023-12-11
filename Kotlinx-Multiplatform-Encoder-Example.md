@@ -21,8 +21,8 @@ The default json-serializer is replaced with [Kotlin.serialization](https://gith
 install(SwaggerUI) {
     encoding {
         exampleEncoder { type, value ->
-        	json.encodeToString(serializer(type!!), value)
-		}
+            json.encodeToString(serializer(type!!), value)
+	}
         //...
     }
 }
@@ -48,8 +48,8 @@ install(SwaggerUI) {
     encoding {
     	//...
         schemaEncoder { type ->
-        	json.encodeToSchema(serializer(type), generateDefinitions = false)
-		}
+            json.encodeToSchema(serializer(type), generateDefinitions = false)
+	}
         schemaDefinitionsField = "definitions"
     }
 }
