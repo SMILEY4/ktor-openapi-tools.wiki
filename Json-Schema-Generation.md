@@ -4,10 +4,10 @@ Json-Schema-Generation is the conversion from a type (`kotlin.reflect.KType`) to
 
 ## Customizing the default Encoder
 
-This project uses the [victools/jsonschema-generator](https://github.com/victools/jsonschema-generator) as the default generator. Its configuration can be customized freely via the "EncodingConfig".
+This project uses the [victools/jsonschema-generator](https://github.com/victools/jsonschema-generator) as the default generator. Its configuration can be customized freely via the "EncodingData".
 
 ```kotlin
-EncodingConfig.DEFAULT_SCHEMA_GENERATOR = SchemaGenerator(
+EncodingData.DEFAULT_SCHEMA_GENERATOR = SchemaGenerator(
     schemaGeneratorConfigBuilder()
         .with(Option.GETTER_METHODS) // include getter-methods in schema
         .without(Option.EXTRA_OPEN_API_FORMAT_VALUES) // don't add openapi specific formats
@@ -43,7 +43,7 @@ It is also possible to only replace the generator for specific types. In this ca
 schemaEncoder { type ->
     when (type) {
         getSchemaType<String>() -> """{"type": "string"}"""  // custom "generator" for strings
-        else -> EncodingConfig.encodeSchema(type) // use default generator for everything else
+        else -> EncodingData.encodeSchema(type) // use default generator for everything else
     }
 }
 ```
