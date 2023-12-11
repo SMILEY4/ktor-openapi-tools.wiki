@@ -4,10 +4,10 @@ json-serialization (for examples) is the conversion from any value (of a given t
 
 ## Customizing the default Encoder
 
-This project uses [jackson](https://github.com/FasterXML/jackson) as the default json-serializer. The configuration of the object-mapper can be customized freely via the "EncodingConfig".
+This project uses [jackson](https://github.com/FasterXML/jackson) as the default json-serializer. The configuration of the object-mapper can be customized freely via the "EncodingData".
 
 ```kotlin
-EncodingConfig.DEFAULT_EXAMPLE_OBJECT_MAPPER = jacksonObjectMapper()
+EncodingData.DEFAULT_EXAMPLE_OBJECT_MAPPER = jacksonObjectMapper()
     .setSerializationInclusion(JsonInclude.Include.NON_NULL)
 ```
 
@@ -20,9 +20,9 @@ The default json-serializer can be completely replaced by another one in the plu
 ```kotlin
 install(SwaggerUI) {
     encoding {
-		exampleEncoder { type, value ->
-        	// convert 'value' to json and return as string
-		}
+	    exampleEncoder { type, value ->
+            // convert 'value' to json and return as string
+	}
     }
 }
 ```
@@ -35,7 +35,7 @@ It is also possible to only replace the serializer for specific types.
 exampleEncoder { type, value ->
     when (type) {
         getSchemaType<String>() -> value.toString()  // custom "serializer" for strings
-        else -> EncodingConfig.encodeExample(value) // use default serializer for everything else
+        else -> EncodingData.encodeExample(value) // use default serializer for everything else
     }
 }
 ```
