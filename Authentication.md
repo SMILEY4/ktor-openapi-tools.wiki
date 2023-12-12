@@ -25,7 +25,7 @@ Configures two security mechanisms "MyBasicAuth" and "MyJwtAuth", that can be us
 
 Multiple default security mechanisms can be specified with `defaultSecuritySchemeNames = setOf(...)` 
 
-See the official [OpenAPI Specification](https://swagger.io/specification/#security-requirement-object) for further information.
+See the official [OpenAPI Specification](https://swagger.io/specification/#security-scheme-object) for further information.
 
 
 
