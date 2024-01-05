@@ -4,7 +4,7 @@
  - bump ktor version to 2.3.7
  - bump swagger-parser version to 2.1.19
 
-# 2.7.2
+## 2.7.2
 
 - fix bug: invalid property "name" in security schemes
 
