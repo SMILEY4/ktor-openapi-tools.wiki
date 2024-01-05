@@ -1,3 +1,13 @@
+## 2.7.3
+
+ - change name of AuthScheme#BEARER from "Bearer" to "bearer"
+ - bump ktor version to 2.3.7
+ - bump swagger-parser version to 2.1.19
+
+# 2.7.2
+
+- fix bug: invalid property "name" in security schemes
+
 ## 2.7.1
 
 - fix: displayed routes using the resources-plugin contained parameters in the url
