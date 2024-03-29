@@ -1,3 +1,16 @@
+## 2.8.0
+
+- add hook whenBuildOpenApiSpecs to process/customize final api-content after openapi-generation generation
+- add withCredentials (see https://swagger.io/docs/open-source-tools/swagger-ui/usage/configuration)
+
+## 2.7.5
+
+- bump victools/jsonschema-generator to 4.33+ and include Option.INLINE_NULLABLE_SCHEMAS
+
+## 2.7.4
+
+- fix bug: incorrect handling of rootHostPath
+
 ## 2.7.3
 
  - change name of AuthScheme#BEARER from "Bearer" to "bearer"
