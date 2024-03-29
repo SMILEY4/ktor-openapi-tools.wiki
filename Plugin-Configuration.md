@@ -15,6 +15,7 @@ install(SwaggerUI) {
         swaggerUrl = "swagger-ui"
         rootHostPath = "/my-ktor-web-app"
         authentication = "MySwaggerAuth"
+        withCredentials = true
         onlineSpecValidator()
         displayOperationId = true
         showTagFilterInput = true
@@ -29,6 +30,7 @@ install(SwaggerUI) {
 - `swaggerUrl` - the url at which the swagger-ui is available
 - `rootHostPath` - the path under which the ktor-app is deployed. Can be useful if a reverse proxy is in use.
 - `authentication` - the name of the authentication method to use for the Swagger-UI and OpenApi-Spec
+- `withCredentials` - If set to true, enables passing credentials, in CORS requests that are sent by the browser (default false).
 - `validatorUrl` - Swagger UI can validate specs against an online validator. This option can be used to enable/disable the validation or supply an url to a custom validator. `disableSpecValidator()` to disable validation (=default), `specValidator("myUrl")` to point to a custom validator, `onlineSpecValidator()` to use the default swagger-ui validator (https://validator.swagger.io/validator)
 - `displayOperationId` - Whether to show the operation-id of endpoints in the list
 - `showTagFilterInput` - Whether the top bar will show an edit box that you can use to filter the tagged operations.
@@ -227,6 +229,7 @@ install(SwaggerUI) {
     spec("specName") {
         //...
     }
+    whenBuildOpenApiSpecs = { openapiSpec -> ... }
     //...
 }
 ```
@@ -238,3 +241,4 @@ install(SwaggerUI) {
 - `pathFilter` - Filter to apply to all routes. Return 'false' for routes to not include them in the OpenApi-Spec and Swagger-UI.
 - `ignoredRouteSelectors ` - ktor route-selectors (and all their sub-classes) in this list are ignored in the route-urls
 - `spec(specName)` - used to customized individual openapi-specs and swagger-uis is multiple are present. The fill plugin-config can be accessed inside the block. The "top-level"-plugin-config serves as a base while inddividual fields can be overwritten inside this block.
+- `whenBuildOpenApiSpecs ` - hook that is executed after the openapi-spec is generated. Allows for more customization of the final content.
