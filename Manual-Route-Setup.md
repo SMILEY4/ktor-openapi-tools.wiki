@@ -5,7 +5,7 @@ The automatic setup can be disabled in the plugin config.
 ```kotlin
 install(SwaggerUI) {
     swagger {
-        automaticRouter = false
+        automaticRouter = false // disable automatic route setup so it does not interfere with manually added routes
     }
 }
 ```
@@ -15,10 +15,10 @@ The required routes can then be added manually:
 ```kotlin
 routing {
     route("api.json") {
-        openApiSpec()
+        openApiSpec() // api-spec json is served at '/api.json'
     }
     route("swagger") {
-        swaggerUI("/api.json")
+        swaggerUI("/api.json") // swagger-ui is available at '/swagger' or '/swagger/index.html'
     }
 }
 ```
