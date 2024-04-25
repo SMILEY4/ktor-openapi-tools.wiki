@@ -1,3 +1,8 @@
+## 2.9.0
+
+- added option to manually configure routing for swagger-ui and api-spec-json
+- added (back) jackson-module - results in jackson annotation and sub-types being detected automatically again
+
 ## 2.8.0
 
 - add hook whenBuildOpenApiSpecs to process/customize final api-content after openapi-generation generation

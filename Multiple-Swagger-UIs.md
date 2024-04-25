@@ -90,3 +90,5 @@ install(SwaggerUI) {
     }
 }
 ```
+
+See [Multiple Swagger-UIs](Multiple-Swagger-UIs.md) for more information on setting up multiple Swagger-UIs.

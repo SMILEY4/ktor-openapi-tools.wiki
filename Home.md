@@ -15,6 +15,7 @@
   - [Json-Schema-Generation](Json-Schema-Generation)
   - [Example Serialization](Example-Serialization)
   - [Kotlinx and Multiplatform Encoder Example](Kotlinx-Multiplatform-Encoder-Example)
+  [Manual Route Setup](Manual-Route-Setup)
 - [Multiple Swagger-UIs](Multiple-Swagger-UIs)
 - [Changelog](Changelog)
 

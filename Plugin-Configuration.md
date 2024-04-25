@@ -11,6 +11,7 @@ Configuration of the Swagger-UI itself
 ```kotlin
 install(SwaggerUI) {
     swagger {
+        automaticRouter = true
         forwardRoot = false
         swaggerUrl = "swagger-ui"
         rootHostPath = "/my-ktor-web-app"
@@ -26,6 +27,7 @@ install(SwaggerUI) {
 }
 ```
 
+- `automaticRouter` - whether to automatically configure routes for swagger-ui and apispec-json
 - `forwardRoot` - whether to forward the "/"-route to the swagger-ui
 - `swaggerUrl` - the url at which the swagger-ui is available
 - `rootHostPath` - the path under which the ktor-app is deployed. Can be useful if a reverse proxy is in use.
