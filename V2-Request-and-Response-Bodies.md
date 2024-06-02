@@ -25,6 +25,6 @@ get("hello", {
 ```
 
 **More Information:**
- - [Basics](Request-and-Response-Bodies-Basics)
- - [Custom Schemas](Request-and-Response-Bodies-Custom-Schemas)
- - [Examples](Request-and-Response-Bodies-Examples)
+ - [Basics](V2-Request-and-Response-Bodies-Basics)
+ - [Custom Schemas](V2-Request-and-Response-Bodies-Custom-Schemas)
+ - [Examples](V2-Request-and-Response-Bodies-Examples)

@@ -236,7 +236,7 @@ install(SwaggerUI) {
 }
 ```
 
-- `defaultUnauthorizedResponse` - the response-information for a "401 Unauthorized"-response to automatically add to each protected route - if not specified otherwise. See [Responses](Documenting-Routes-(Responses)) for more information.
+- `defaultUnauthorizedResponse` - the response-information for a "401 Unauthorized"-response to automatically add to each protected route - if not specified otherwise. See [Responses](V2-Documenting-Routes-(Responses)) for more information.
 - `defaultSecuritySchemeName` - The name of the security scheme to automatically use for each protected route - if not specified otherwise.
 - `defaultSecuritySchemeNames` - The name of the security schemes to automatically use for each protected route - if not specified otherwise.
 - `generateTags` - Takes the url of a route as a list (split at every "/") and returns tags for the route (null-elements are ignored).

@@ -32,7 +32,7 @@ get("hello", {
 Maps Http-Status-Codes to Response-Specification-Objects. A status code can only be defined once (though it is possible to provide multiple example bodies for a status code). If the route requires authentication, an optional default response documentation for "401 Unauthorized" is added, if one is specified via `defaultUnauthorizedResponse` in the plugin configuration.
 
 - `description` - A short description of the response
-- `body` - the (optional) response body. See [Request and Response Bodies](Request-and-Response-Bodies) for more information.
+- `body` - the (optional) response body. See [Request and Response Bodies](V2-Request-and-Response-Bodies) for more information.
 - `header` - any amount of headers.
   - `description` - a short description of the header
   - `required` - whether the header is required or optional

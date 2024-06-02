@@ -48,4 +48,4 @@ schemaEncoder { type ->
 }
 ```
 
-An example replacing victools/jsonschema-generator with a kotlinx-compatible generator can be found [here](Kotlinx-Multiplatform-Encoder-Example.md).
+An example replacing victools/jsonschema-generator with a kotlinx-compatible generator can be found [here](V2-Kotlinx-Multiplatform-Encoder-Example).

@@ -91,5 +91,5 @@ data class Person(
 
 ## Customizing json-serialization
 
-See [here](Cusomizing-Schema-and-Example-Encoding) for more information.
+See [here](V2-Cusomizing-Schema-and-Example-Encoding) for more information.
 

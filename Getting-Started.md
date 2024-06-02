@@ -28,11 +28,9 @@ install(SwaggerUI) {
 
 For more information about plugin configuration see:
 
-- TODO: links⚠️
-- plugin configuration
-- openapi-spec configuration
-- Multiple api-specs
-
+- [Plugin and Swagger-UI](Plugin-and-Swagger-Configuration)
+- [OpenApi-Specification](OpenApi-Spec-Configuration)
+- [Multiple Api-Specs](Multiple-Api--Specs)
 
 
 # Routing for Swagger-UI and OpenApi-Spec
@@ -55,8 +53,7 @@ routing {
 
 For more information about routing with multiple independent api-specs, see:
 
-- TODO: links⚠️
-- Multiple api-specs
+- [Multiple Api-Specs](Multiple-Api--Specs)
 
 
 
@@ -114,10 +111,10 @@ routing {
 
 For more information about documenting routes, see:
 
-- TODO: links⚠️
-- basic route documentation
-- documenting type and schemas
-- customizing schemas
+- [Basic Information](Basic-Information)
+- [Types and Schemas](Types-and-Schemas)
+- [Customizing Schemas](Customizing-Schemas)
+- [Shared Examples](Shared-Examples)
 
 
 
@@ -125,4 +122,4 @@ For more information about documenting routes, see:
 
 Runnable examples can be found here: 
 
-- TODO: link ⚠️
+- [ktor-swagger-ui-examples](https://github.com/SMILEY4/ktor-swagger-ui/tree/release/ktor-swagger-ui-examples/src/main/kotlin/io/github/smiley4/ktorswaggerui/examples)
