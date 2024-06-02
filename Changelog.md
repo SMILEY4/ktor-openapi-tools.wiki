@@ -1,3 +1,7 @@
+## 2.10.0
+
+- [ktor.deployment.rootPath](https://ktor.io/docs/server-configuration-file.html#predefined-properties) is appended to paths in openapi.json
+
 ## 2.9.0
 
 - added option to manually configure routing for swagger-ui and api-spec-json
