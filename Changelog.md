@@ -54,7 +54,7 @@
 
 ## 2.3.1
 
-- fix bug: schemas with wildcard generics (e.g. Array<*>) throw exception
+- fix bug: schemas with wildcard generics (e.g. Array<\*>) throw exception
 
 ## 2.3.0
 
@@ -185,4 +185,3 @@
 - support external json-schemas for bodies
 - support for default responses and responses for custom status-codes
 - support `operationId`
-
