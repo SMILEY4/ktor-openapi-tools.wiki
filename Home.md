@@ -1,25 +1,17 @@
-- [Installation](Installation)
-- [Plugin Configuration](Plugin-Configuration)
-- [Documenting Routes](Documenting-Routes)
-	- [Basics](Basics-(Documenting-Routes))
-	- [Request](Request)
-		- [Parameters](Request-Parameters)
-	- [Responses](Responses)
-	- [Request and Response Bodies](Request-and-Response-Bodies)
-	  - [Basics](Request-and-Response-Bodies-Basics)
-	  - [Custom Schemas](Request-and-Response-Bodies-Custom-Schemas)
-	  - [Examples](Request-and-Response-Bodies-Examples)
-	- [Type-safe Routes (Resources-Plugin)](Resources-Plugin)
-- [Authentication](Authentication)
-- [Customizing Schema and Example Encoding](Cusomizing-Schema-and-Example-Encoding)
-  - [Json-Schema-Generation](Json-Schema-Generation)
-  - [Example Serialization](Example-Serialization)
-  - [Kotlinx and Multiplatform Encoder Example](Kotlinx-Multiplatform-Encoder-Example)
-  [Manual Route Setup](Manual-Route-Setup)
-- [Multiple Swagger-UIs](Multiple-Swagger-UIs)
-- [Changelog](Changelog)
+## Content
 
+- [Getting Started](Getting-Started)
+- Configuration
+	- [Plugin and Swagger-UI](Plugin-and-Swagger-Configuration)
+	- [OpenApi-Specification](OpenApi-Spec-Configuration)
+- Documenting Routes
+	- [Basic Information](Basic-Information)
+	- [Types and Schemas](Types-and-Schemas)
+    - [Customizing Schema Generation](Customizing-Schema-Generation)
+    - [Shared Examples](Shared-Examples)
+- [Multiple Api-Specs](Multiple-Api--Specs)
+- [Examples](https://github.com/SMILEY4/ktor-swagger-ui/tree/release/ktor-swagger-ui-examples/src/main/kotlin/io/github/smiley4/ktorswaggerui/examples)
 
-
-For the documentation of versions 1.x click [here](V1-Home).
-
+Documentation for previous versions:
+- [Version 2.x](V2-Home)
+- [Version 1.x](V1-Home)

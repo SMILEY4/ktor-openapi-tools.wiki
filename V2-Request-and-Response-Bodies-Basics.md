@@ -13,7 +13,7 @@ body<String>() {
 
 - `description` - A brief description of the body
 - `required` - whether the body is required or optional
-- `example` - specifies a single example for the body. Any amount of examples can be added to a body. See [Examples](Request-and-Response-Bodies-Examples) for more information.
+- `example` - specifies a single example for the body. Any amount of examples can be added to a body. See [Examples](V2-Request-and-Response-Bodies-Examples) for more information.
 - `mediaType` - the media-type of the object (application/json or text/plain by default)
 
 
@@ -163,4 +163,4 @@ request {
 
 ## Customizing Schema-Generation
 
-See [here](Cusomizing-Schema-and-Example-Encoding) for more information.
+See [here](V2-Cusomizing-Schema-and-Example-Encoding) for more information.

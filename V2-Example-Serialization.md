@@ -40,4 +40,4 @@ exampleEncoder { type, value ->
 }
 ```
 
-An example replacing jackson with kotlinx can be found [here](Kotlinx-Multiplatform-Encoder-Example.md).
+An example replacing jackson with kotlinx can be found [here](V2-Kotlinx-Multiplatform-Encoder-Example).
