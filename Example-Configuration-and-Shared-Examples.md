@@ -49,7 +49,7 @@ install(SwaggerUI) {
 }
 ```
 
-**Referencing Shared Examples**
+**Referencing Shared Examples in Routes**
 
 ```kotlin
 body<MyExampleClass> {
