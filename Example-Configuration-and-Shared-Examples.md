@@ -3,9 +3,15 @@
 The encoding of example values can be customized with the encoder config. If no encoder is specified, the example value will be encoded by swagger.
 
 ```kotlin
-encoder { type, example ->
-    // always encoding example as a string
-    example.toString()
+install(SwaggerUI) {
+    examples {
+
+        encoder { type, example ->
+            // always encoding example as a string
+            example.toString()
+        }
+
+    }
 }
 ```
 
