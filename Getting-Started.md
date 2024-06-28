@@ -114,7 +114,7 @@ For more information about documenting routes, see:
 - [Basic Information](Basic-Information)
 - [Types and Schemas](Types-and-Schemas)
 - [Customizing Schemas](Customizing-Schemas)
-- [Shared Examples](Shared-Examples)
+- [Example Configuration and Shared Examples](Example-Configuration-and-Shared-Examples)
 
 
 

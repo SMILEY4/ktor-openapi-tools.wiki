@@ -1,3 +1,56 @@
+## 3.1.0
+
+- add option to customize schema encoding
+
+
+## 3.0.1
+
+- fixed body of defaultUnauthorizedResponse
+- upgraded schema-kenerator from 1.0.0 to 1.0.1
+
+
+## 2.10.1
+
+- fixd bug: routes with same "url" not added to spec when rootHost-path is configured
+
+## 3.0.0
+
+- improved default schema-generator configuration
+- improved documentation
+
+**Changes from [3.0.0-beta1](https://github.com/SMILEY4/ktor-swagger-ui/releases/tag/3.0.0-beta1)**
+
+- reworked schema and example handling; replaced previously used json schema generator with https://github.com/SMILEY4/schema-kenerator
+    *this switch should result in more predictable behavior, cleaner schemas in the spec and allow for more flexibility and better support for future features and bugfixes specific to the ktor-swagger-ui plugin*
+
+- dropped automatic swagger-ui routing. Routes for swagger-ui and the openapi-file have to be added manually at the desired url
+    *this change should make the routing of the ui and spec more visible and intuitive while also allowing for easier customization of the routes*
+
+- cleaned up plugin-configuration and openapi-dsl
+    *removed no longer necessary configuration and cleaned up existing groups making the plugin config a bit cleaner*
+
+- examples are no longer part of the tests and have been moved to an own subproject. Reworked examples to better showcase functionalities.
+
+**Changes from [3.0.0-beta2](https://github.com/SMILEY4/ktor-swagger-ui/releases/tag/3.0.0-beta2)**
+
+- improved (added back) proper dsl for schemas and examples
+- upgraded to schema-kenerator version 0.2.0 (https://github.com/SMILEY4/schema-kenerator/releases/tag/0.2.0)
+
+**Changes from [3.0.0-beta3](https://github.com/SMILEY4/ktor-swagger-ui/releases/tag/3.0.0-beta3)**
+
+- add option to disable syntax highlighting (`SwaggerUiSyntaxHighlight#DISABLED`)
+- upgrade schema-kenerator to version 0.4.0 (https://github.com/SMILEY4/schema-kenerator/releases/tag/0.4.0)
+- uprade swagger-ui webjars to version 5.17.11
+- upgrade to openapi version 3.1.0 and add support for more properties
+  - added `info.summary`
+  - added `license.identifier`
+  - added `server.variables`
+  - added `header.explode`
+  - added `parameter.style`
+  - added `route.externalDocs`, `route.servers`
+- fix: swagger routing config
+
+
 ## 2.10.0
 
 - [ktor.deployment.rootPath](https://ktor.io/docs/server-configuration-file.html#predefined-properties) is appended to paths in openapi.json

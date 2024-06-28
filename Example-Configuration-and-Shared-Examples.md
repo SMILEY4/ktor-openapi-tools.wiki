@@ -1,3 +1,22 @@
+## Customizing Example Encoding
+
+The encoding of example values can be customized with the encoder config. If no encoder is specified, the example value will be encoded by swagger.
+
+```kotlin
+encoder { type, example ->
+    // always encoding example as a string
+    example.toString()
+}
+```
+
+Parameters
+
+- `type` - information about the type the example is for
+- `example` - the example value to encode
+
+
+## Shared Examples
+
 Global/Shared examples can be defined in the examples section of the plugin config and then referenced by route documentation. Shared examples are placed in the components/examples-section of the final OpenApi-spec.
 
 **Defining Shared Examples**
