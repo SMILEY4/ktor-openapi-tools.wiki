@@ -157,4 +157,6 @@ install(SwaggerUI) {
 }
 ```
 
-When a body or parameter in a request or response defines a schema of a type that is overwritten in the config, the other given type or schema will be used instead. This does not work for overwriting types nested in other types. See [Customizing Schema Generation](Customizing-Schema-Generation) and [schema-kenerator Type Redirects](https://github.com/SMILEY4/schema-kenerator/wiki/Type-Redirects) instead.
+When a body or parameter in a request or response defines a schema of a type that is overwritten in the config, the other given type or schema will be used instead.
+
+⚠️ Overwriting only work for top-level types and not nested structures (e.g. fields in other types). See [Customizing Schema Generation](Customizing-Schema-Generation) and [schema-kenerator Type Redirects](https://github.com/SMILEY4/schema-kenerator/wiki/Type-Redirects) instead.
