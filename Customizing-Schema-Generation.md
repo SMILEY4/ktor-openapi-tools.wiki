@@ -25,4 +25,4 @@ schemas {
 }
 ```
 
-More information can be found in the [wiki of the schema-kenerator project](https://github.com/SMILEY4/schema-kenerator/wiki).
+More information can be found in the [wiki of the schema-kenerator project](https://github.com/SMILEY4/schema-kenerator/wiki) together with an overview of the additionaly required dependencies [here](https://github.com/SMILEY4/schema-kenerator/wiki/Modules-Overview).
