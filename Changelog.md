@@ -1,13 +1,26 @@
+## 3.3.1
+
+- upgrade schema-kenerator to version 1.1.1
+
+## 3.3.0
+
+- upgrade schema-kenerator from 1.0.1 to 1.1.0
+- path-parameters are not "required" by default
+- fixed issue with config merging, resulting in some plugin config changes to be ignored or having no effect
+
+## 3.2.0
+
+- fixed bug: security examples not generated with correct type
+- quality of life improvements to dsl 
+
 ## 3.1.0
 
 - add option to customize schema encoding
-
 
 ## 3.0.1
 
 - fixed body of defaultUnauthorizedResponse
 - upgraded schema-kenerator from 1.0.0 to 1.0.1
-
 
 ## 2.10.1
 

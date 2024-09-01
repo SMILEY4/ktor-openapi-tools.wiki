@@ -9,6 +9,7 @@
     - [Example Configuration and Shared Examples](Example-Configuration-and-Shared-Examples)
 - [Multiple Api-Specs](Multiple-Api--Specs)
 - [Examples](https://github.com/SMILEY4/ktor-swagger-ui/tree/release/ktor-swagger-ui-examples/src/main/kotlin/io/github/smiley4/ktorswaggerui/examples)
+- [Changelog](Changelog)
 
 Documentation for previous versions:
 - [Version 2.x](V2-Home)
