@@ -1,3 +1,14 @@
+## 3.5.0
+
+- upgrade schema-kenerator to version 1.4.1
+- fixed: incorrect http-status-code format in responses object
+- fixed: "ktor.deployment.rootPath" is included in paths
+
+## 3.4.0
+
+- upgrade schema-kenerator to version 1.2.2
+- removed some openapi fields with default values in the generated spec that are usually optional (this resulted in some invalid schemas before)
+
 ## 3.3.1
 
 - upgrade schema-kenerator to version 1.1.1
