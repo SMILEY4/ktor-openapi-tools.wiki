@@ -1,3 +1,9 @@
+## 3.5.1
+
+- properly render openapi-spec as 3.1.0
+- upgrade schema-kenerator from 1.4.1 to 1.4.3
+- upgrade ktor from 2.3.11 to 2.3.12
+
 ## 3.5.0
 
 - upgrade schema-kenerator to version 1.4.1
