@@ -1,3 +1,16 @@
+## 3.6.0
+
+- support location "cookies" for request parameters
+- option to serve api-spec as yaml instead of json
+     ```kotlin
+     install(SwaggerUI) {
+         outputFormat = OutputFormat.YAML
+     }
+     ```
+- fix bug: additional slashes in routes caused parts of url being dropped
+- upgrade schema kenerator from 1.4.3 to [1.5.0](https://github.com/SMILEY4/schema-kenerator/releases/tag/1.5.0)
+- bump versions of some dependencies
+
 ## 3.5.1
 
 - properly render openapi-spec as 3.1.0
