@@ -1,3 +1,8 @@
+## 4.0.0
+
+- upgrade ktor to 3.0.0 ([#140](https://github.com/SMILEY4/ktor-swagger-ui/pull/140))
+- removed unnecessary ktor Webjars plugin
+
 ## 3.6.0
 
 - support location "cookies" for request parameters
