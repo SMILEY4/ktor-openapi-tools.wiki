@@ -1,11 +1,11 @@
 ## 4.1.0
 
 - add default kotlinx example encoder
-- add `ignoredRouteSelectorClassNames` in case class to ignore is not puplic (https://github.com/SMILEY4/ktor-swagger-ui/pull/149)
+- add `ignoredRouteSelectorClassNames` in case class to ignore is not public ([#149](https://github.com/SMILEY4/ktor-swagger-ui/pull/149))
 - upgrade schema-kenerator from 1.5.0 to [1.6.0](https://github.com/SMILEY4/schema-kenerator/releases/tag/1.6.0)
 - add `@KtorDsl` annotation on documented routes
 - fixed: default security schema did not correctly use components section
-- fixed documented resource routes (https://github.com/SMILEY4/ktor-swagger-ui/pull/153)
+- fixed documented resource routes ([#153](https://github.com/SMILEY4/ktor-swagger-ui/pull/153))
 
 ## 4.0.0
 
