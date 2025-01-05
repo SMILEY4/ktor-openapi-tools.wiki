@@ -18,7 +18,7 @@ schemas {
             type
                 .processReflection()
                 .generateSwaggerSchema()
-                .withAutoTitle(TitleType.SIMPLE)
+                .withTitle(TitleType.SIMPLE)
                 .compileReferencingRoot()
         }
     }
