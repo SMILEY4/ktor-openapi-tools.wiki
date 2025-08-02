@@ -1,3 +1,5 @@
+⚠️ This Wiki is no longer maintained! See https://smiley4.github.io/ktor-openapi-tools/latest/ for the latest documentation.
+
 ## Content
 
 - [Getting Started](Getting-Started)
